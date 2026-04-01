@@ -1,0 +1,6 @@
+*.png
+models/saved/
+__pycache__/
+*.pyc
+*.pt
+.env
